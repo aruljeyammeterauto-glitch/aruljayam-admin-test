@@ -943,7 +943,7 @@ public class MainActivity extends Activity {
             rates.set(
                     values,
                     SetOptions.merge()
-            ).addOnSuccessListener(v -> {
+            ).addOnSuccessListener(result -> {
                 toast("RATES SAVED");
                 save.setEnabled(true);
             }).addOnFailureListener(e -> {
